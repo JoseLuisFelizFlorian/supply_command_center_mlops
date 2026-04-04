@@ -6,6 +6,32 @@ __pycache__/
 # C extensions
 *.so
 
+# Ignorar datos y modelos pesados
+*.csv
+*.parquet
+*.db
+*.sqlite3
+*.pkl
+*.npy
+
+# Ignorar entornos virtuales y caché
+venv/
+__pycache__/
+.env
+.ipynb_checkpoints/
+
+# Excepciones (Permitir archivos de muestra si los creas)
+!data/00_sample/*.csv
+!data/00_sample/*.parquet
+!data/00_sample/*.db
+!data/00_sample/*.sqlite3
+!data/00_sample/*.pkl
+!data/00_sample/*.npy
+
+#
+
+
+
 # Distribution / packaging
 .Python
 build/
